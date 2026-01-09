@@ -56,6 +56,11 @@ body {
     --sidebar-accent-foreground: 0 0% 98%;
     --sidebar-border: 266 40% 20%;
     --sidebar-ring: 24 95% 58%;
+    
+    /* FedEx Brand Colors */
+    --fedex-purple: #4D148C;
+    --fedex-orange: #FF6200;
+    --fedex-gray: #5F5F5F;
   }
 
   .dark {
@@ -111,5 +116,44 @@ body {
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+/* FedEx Brand Utilities */
+@layer utilities {
+  .text-fedex-purple {
+    color: #4D148C;
+  }
+  
+  .text-fedex-orange {
+    color: #FF6200;
+  }
+  
+  .text-fedex-gray {
+    color: #5F5F5F;
+  }
+  
+  .bg-fedex-purple {
+    background-color: #4D148C;
+  }
+  
+  .bg-fedex-orange {
+    background-color: #FF6200;
+  }
+  
+  .border-fedex-purple {
+    border-color: #4D148C;
+  }
+  
+  .border-fedex-orange {
+    border-color: #FF6200;
+  }
+  
+  .hover\:bg-fedex-orange:hover {
+    background-color: #FF6200;
+  }
+  
+  .hover\:bg-fedex-purple:hover {
+    background-color: #4D148C;
   }
 }
